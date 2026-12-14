@@ -1,0 +1,21 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "flat vector sticker illustration, bold dark outlines, bright flat colours, thick white die-cut sticker border, simple shapes, centered, isolated on a plain pale cream background",
+ "negative": "text, letters, words, watermark, signature, logo, photo, photorealistic, 3d render, gradient mesh, blurry, lowres, jpeg artifacts, deformed, cropped, multiple objects, frame, banner, sign, label, writing, typography, ribbon",
+ "jobs": [
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/chai.png",
+   "prompt": "a small roadside Indian tea stall cart with a steel kettle on a stove and small glass tumblers, no signboard",
+   "w": 1024,
+   "h": 1024,
+   "seed": 21
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/horn.png",
+   "prompt": "a road speed breaker hump painted with yellow and black stripes on grey asphalt",
+   "w": 1024,
+   "h": 1024,
+   "seed": 5
+  }
+ ]
+}

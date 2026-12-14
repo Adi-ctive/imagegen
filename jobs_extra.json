@@ -1,0 +1,215 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/extra/annapurna__s11.png",
+   "prompt": "a South Indian style Hindu temple gateway tower with tiers of colourful sculpted figures, carved stone elephant sculptures standing on pedestals at the entrance, bright daylight",
+   "negative": "live elephant, animals, people, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/annapurna__s23.png",
+   "prompt": "a South Indian style Hindu temple gateway tower with tiers of colourful sculpted figures, carved stone elephant sculptures standing on pedestals at the entrance, bright daylight",
+   "negative": "live elephant, animals, people, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/light-sound-show__s11.png",
+   "prompt": "a sandstone hill fort palace at night lit by coloured spotlights in purple and gold, beams of light on the walls, audience silhouettes seated in the foreground, stars",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/light-sound-show__s23.png",
+   "prompt": "a sandstone hill fort palace at night lit by coloured spotlights in purple and gold, beams of light on the walls, audience silhouettes seated in the foreground, stars",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/tighra-dam__s11.png",
+   "prompt": "a wide calm reservoir lake behind a stone dam wall, low green hills, small boats, picnic spot, soft afternoon",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/tighra-dam__s23.png",
+   "prompt": "a wide calm reservoir lake behind a stone dam wall, low green hills, small boats, picnic spot, soft afternoon",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/db-city-mall__s11.png",
+   "prompt": "a modern shopping mall building with glass facade and bright signboards, people walking, evening city lights",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/db-city-mall__s23.png",
+   "prompt": "a modern shopping mall building with glass facade and bright signboards, people walking, evening city lights",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/phool-bagh__s11.png",
+   "prompt": "a green city park with flower beds, old trees and walking paths, morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/phool-bagh__s23.png",
+   "prompt": "a green city park with flower beds, old trees and walking paths, morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/phoenix-citadel__s11.png",
+   "prompt": "a large modern shopping mall with a glass atrium, escalators and bright shop fronts, lively evening",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/phoenix-citadel__s23.png",
+   "prompt": "a large modern shopping mall with a glass atrium, escalators and bright shop fronts, lively evening",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/treasure-island__s11.png",
+   "prompt": "a modern city shopping mall on a busy road with glass facade and lights, evening traffic",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/treasure-island__s23.png",
+   "prompt": "a modern city shopping mall on a busy road with glass facade and lights, evening traffic",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/meghdoot-garden__s11.png",
+   "prompt": "a landscaped city garden with fountains, lawns and flower beds, families relaxing, evening light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/meghdoot-garden__s23.png",
+   "prompt": "a landscaped city garden with fountains, lawns and flower beds, families relaxing, evening light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/mrignayani__s11.png",
+   "prompt": "a handicrafts emporium interior with colourful handwoven saris, Chanderi and Maheshwari fabrics, brass crafts and dolls on shelves",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/mrignayani__s23.png",
+   "prompt": "a handicrafts emporium interior with colourful handwoven saris, Chanderi and Maheshwari fabrics, brass crafts and dolls on shelves",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/gulawat-lotus-valley__s11.png",
+   "prompt": "a lake full of pink lotus flowers and green lotus leaves with a long narrow bridge across the water, morning mist",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/gulawat-lotus-valley__s23.png",
+   "prompt": "a lake full of pink lotus flowers and green lotus leaves with a long narrow bridge across the water, morning mist",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/ralamandal__s11.png",
+   "prompt": "a dry deciduous forest on a hill with a winding trekking trail, deer, an old hunting lodge on the hilltop in the distance",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/ralamandal__s23.png",
+   "prompt": "a dry deciduous forest on a hill with a winding trekking trail, deer, an old hunting lodge on the hilltop in the distance",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/patalpani__s11.png",
+   "prompt": "a tall waterfall plunging into a deep green gorge, monsoon season, lush cliffs, mist",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/patalpani__s23.png",
+   "prompt": "a tall waterfall plunging into a deep green gorge, monsoon season, lush cliffs, mist",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/extra/choral-dam__s11.png",
+   "prompt": "a quiet reservoir surrounded by forested hills, calm water, a small dam wall, golden hour",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/extra/choral-dam__s23.png",
+   "prompt": "a quiet reservoir surrounded by forested hills, calm water, a small dam wall, golden hour",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  }
+ ]
+}

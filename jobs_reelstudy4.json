@@ -1,0 +1,9 @@
+{"model":"dreamshaper-xl","style":"","negative":"text, watermark, logo, letters, people, blurry, deformed, cartoon",
+"jobs":[
+{"out":"out/reelstudy/b_bare.png","w":1344,"h":768,"seed":301,"prompt":"architectural photograph of an empty unfinished apartment interior under construction, bare concrete floor and ceiling, exposed ducts, floor to ceiling windows with city view at blue hour, ladder, work light, wide angle"},
+{"out":"out/reelstudy/b_done.png","w":1344,"h":768,"seed":301,"prompt":"architectural photograph of a finished empty modern apartment interior, light oak floor, white walls, recessed lights, floor to ceiling windows with city view at blue hour, wide angle"},
+{"out":"out/reelstudy/b_p1.png","w":1024,"h":1280,"seed":311,"prompt":"architectural photograph of a modern steel and glass office tower under a clear sky, low angle"},
+{"out":"out/reelstudy/b_p2.png","w":1024,"h":1280,"seed":312,"prompt":"architectural photograph of a concrete pedestrian bridge over a river at dusk, long exposure"},
+{"out":"out/reelstudy/b_p3.png","w":1024,"h":1280,"seed":313,"prompt":"architectural photograph of a brick and timber school building with large windows, morning light"},
+{"out":"out/reelstudy/b_p4.png","w":1024,"h":1280,"seed":314,"prompt":"architectural photograph of a large steel warehouse frame under construction with a crane, golden hour"}
+]}

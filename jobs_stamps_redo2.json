@@ -1,0 +1,39 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/stamps/padavali__s61.png",
+   "prompt": "an ancient richly carved sandstone Shiva temple hall with many ornately carved pillars and a carved ceiling, inside an 18th century fort wall, rural Madhya Pradesh",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa, elephant, animals, guitar, musical instrument",
+   "w": 1280,
+   "h": 640,
+   "seed": 61
+  },
+  {
+   "out": "out/stamps/padavali__s73.png",
+   "prompt": "an ancient richly carved sandstone Shiva temple hall with many ornately carved pillars and a carved ceiling, inside an 18th century fort wall, rural Madhya Pradesh",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa, elephant, animals, guitar, musical instrument",
+   "w": 1280,
+   "h": 640,
+   "seed": 73
+  },
+  {
+   "out": "out/stamps/sarod-ghar__s61.png",
+   "prompt": "an old two storey heritage haveli house in Gwalior with a carved arched verandah, wooden balconies and a small front courtyard garden, quiet lane",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa, elephant, animals, guitar, musical instrument",
+   "w": 1280,
+   "h": 640,
+   "seed": 61
+  },
+  {
+   "out": "out/stamps/sarod-ghar__s73.png",
+   "prompt": "an old two storey heritage haveli house in Gwalior with a carved arched verandah, wooden balconies and a small front courtyard garden, quiet lane",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa, elephant, animals, guitar, musical instrument",
+   "w": 1280,
+   "h": 640,
+   "seed": 73
+  }
+ ]
+}

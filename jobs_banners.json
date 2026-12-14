@@ -1,0 +1,49 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/banners/dusk.png",
+   "prompt": "a hilltop sandstone fort silhouette at dusk across a wide horizon, indigo sky fading to orange, birds",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  },
+  {
+   "out": "out/banners/marigold.png",
+   "prompt": "strings of orange and yellow marigold flowers hanging as a festive toran garland across a cream background, mango leaves",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  },
+  {
+   "out": "out/banners/monsoon.png",
+   "prompt": "monsoon rain over stone steps of an old water tank, green hills, grey blue clouds, reflections",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  },
+  {
+   "out": "out/banners/diwali.png",
+   "prompt": "Diwali night with glowing paper lanterns and rows of clay diyas, deep maroon and gold, warm bokeh",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  },
+  {
+   "out": "out/banners/peacock.png",
+   "prompt": "a peacock with its tail spread in a lush Mughal garden, teal and emerald, ornamental foliage",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  },
+  {
+   "out": "out/banners/stars.png",
+   "prompt": "a sandstone fort on a hill under a starry indigo night sky, glowing windows, crescent moon",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  }
+ ]
+}

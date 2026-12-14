@@ -1,0 +1,127 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/fix/banner_monsoon__s5.png",
+   "prompt": "heavy monsoon rain falling on wide stone ghat steps leading down to a river, small stone shrines on the ghats, green hills, dark grey blue clouds, rain streaks",
+   "negative": "sunny, castle, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  },
+  {
+   "out": "out/fix/banner_monsoon__s19.png",
+   "prompt": "heavy monsoon rain falling on wide stone ghat steps leading down to a river, small stone shrines on the ghats, green hills, dark grey blue clouds, rain streaks",
+   "negative": "sunny, castle, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1536,
+   "h": 512,
+   "seed": 19
+  },
+  {
+   "out": "out/fix/banner_monsoon__s33.png",
+   "prompt": "heavy monsoon rain falling on wide stone ghat steps leading down to a river, small stone shrines on the ghats, green hills, dark grey blue clouds, rain streaks",
+   "negative": "sunny, castle, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1536,
+   "h": 512,
+   "seed": 33
+  },
+  {
+   "out": "out/fix/banner_stars__s5.png",
+   "prompt": "an Indian sandstone hill fort with round bastions and small domed chhatris under a starry indigo night sky, glowing windows, crescent moon",
+   "negative": "conical roof, spire, european castle, turret, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1536,
+   "h": 512,
+   "seed": 5
+  },
+  {
+   "out": "out/fix/banner_stars__s19.png",
+   "prompt": "an Indian sandstone hill fort with round bastions and small domed chhatris under a starry indigo night sky, glowing windows, crescent moon",
+   "negative": "conical roof, spire, european castle, turret, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1536,
+   "h": 512,
+   "seed": 19
+  },
+  {
+   "out": "out/fix/banner_stars__s33.png",
+   "prompt": "an Indian sandstone hill fort with round bastions and small domed chhatris under a starry indigo night sky, glowing windows, crescent moon",
+   "negative": "conical roof, spire, european castle, turret, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1536,
+   "h": 512,
+   "seed": 33
+  },
+  {
+   "out": "out/fix/avatar_diya__s3.png",
+   "prompt": "a single small clay diya oil lamp with one small teardrop flame, warm glow, centered round avatar icon, simple soft gradient background",
+   "negative": "big flame, fire, candle, two flames, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/fix/avatar_diya__s17.png",
+   "prompt": "a single small clay diya oil lamp with one small teardrop flame, warm glow, centered round avatar icon, simple soft gradient background",
+   "negative": "big flame, fire, candle, two flames, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 17
+  },
+  {
+   "out": "out/fix/avatar_diya__s29.png",
+   "prompt": "a single small clay diya oil lamp with one small teardrop flame, warm glow, centered round avatar icon, simple soft gradient background",
+   "negative": "big flame, fire, candle, two flames, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 29
+  },
+  {
+   "out": "out/fix/avatar_tabla__s3.png",
+   "prompt": "an Indian tabla pair: one small tall wooden drum and one larger round metal bass drum side by side, black circles on the drum heads, centered round avatar icon, simple soft gradient background",
+   "negative": "three drums, conga, bongo, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/fix/avatar_tabla__s17.png",
+   "prompt": "an Indian tabla pair: one small tall wooden drum and one larger round metal bass drum side by side, black circles on the drum heads, centered round avatar icon, simple soft gradient background",
+   "negative": "three drums, conga, bongo, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 17
+  },
+  {
+   "out": "out/fix/avatar_tabla__s29.png",
+   "prompt": "an Indian tabla pair: one small tall wooden drum and one larger round metal bass drum side by side, black circles on the drum heads, centered round avatar icon, simple soft gradient background",
+   "negative": "three drums, conga, bongo, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 29
+  },
+  {
+   "out": "out/fix/avatar_kite__s3.png",
+   "prompt": "a diamond shaped Indian paper patang kite with a small tail flying in a blue sky with its string, bright colours, centered round avatar icon",
+   "negative": "hot air balloon, parachute, umbrella, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/fix/avatar_kite__s17.png",
+   "prompt": "a diamond shaped Indian paper patang kite with a small tail flying in a blue sky with its string, bright colours, centered round avatar icon",
+   "negative": "hot air balloon, parachute, umbrella, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 17
+  },
+  {
+   "out": "out/fix/avatar_kite__s29.png",
+   "prompt": "a diamond shaped Indian paper patang kite with a small tail flying in a blue sky with its string, bright colours, centered round avatar icon",
+   "negative": "hot air balloon, parachute, umbrella, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1024,
+   "h": 1024,
+   "seed": 29
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "model": "dreamshaper-xl",
+  "style": "professional outdoor photograph, shot on Sony A7R IV, natural light, ultra detailed, photorealistic, high dynamic range, sharp focus",
+  "negative": "cartoon, illustration, painting, drawing, anime, cgi, 3d render, text, watermark, logo, signature, people, blurry, oversaturated, deformed",
+  "jobs": [
+    {"out": "out/ebaja27/hero_ridge_dusk.png", "w": 1344, "h": 768, "seed": 11, "prompt": "empty rugged dirt trail running along a rocky mountain ridge at golden hour, dust hanging in the warm air, vast valley below, dramatic sky, wide angle landscape"},
+    {"out": "out/ebaja27/hero_switchback.png", "w": 1344, "h": 768, "seed": 12, "prompt": "winding gravel switchback road climbing a barren Himalayan mountain, dramatic clouds, late afternoon light, epic scale"},
+    {"out": "out/ebaja27/hero_canyon.png", "w": 1344, "h": 768, "seed": 13, "prompt": "red rock canyon with a dusty off-road dirt track in the foreground, low sun, long shadows, desert mountains"},
+    {"out": "out/ebaja27/mud_track.png", "w": 1344, "h": 768, "seed": 14, "prompt": "muddy off-road track through a forested hill with puddles and deep tyre ruts, overcast moody light, mist in the trees"},
+    {"out": "out/ebaja27/gravel_climb.png", "w": 1344, "h": 768, "seed": 15, "prompt": "ground level low angle view of a steep loose gravel and rock climb, jagged mountains behind, harsh midday sun"},
+    {"out": "out/ebaja27/misty_peaks.png", "w": 1344, "h": 768, "seed": 16, "prompt": "layered misty mountain ranges at dawn, blue hour, soft fog between the ridges, minimal and calm"},
+    {"out": "out/ebaja27/night_peaks.png", "w": 1344, "h": 768, "seed": 17, "prompt": "dark mountain silhouettes under a deep night sky full of stars, faint orange glow on the horizon, minimal"},
+    {"out": "out/ebaja27/dust_cloud.png", "w": 1344, "h": 768, "seed": 18, "prompt": "thick cloud of dust and dirt kicked up into the air, backlit by the sun, isolated on a pure black background, high speed photograph"},
+    {"out": "out/ebaja27/mud_splash.png", "w": 1344, "h": 768, "seed": 19, "prompt": "brown mud splatter and flying mud droplets frozen in motion, isolated on a pure black background, studio high speed photograph"},
+    {"out": "out/ebaja27/tyre_tracks.png", "w": 1344, "h": 768, "seed": 20, "prompt": "top down aerial view of deep off-road tyre tracks pressed into dry cracked mud, texture"},
+    {"out": "out/ebaja27/rock_texture.png", "w": 1344, "h": 768, "seed": 21, "prompt": "close up of dark rough basalt rock surface with fine dust, texture, low light, moody"},
+    {"out": "out/ebaja27/ridge_a.png", "w": 1536, "h": 640, "seed": 31, "prompt": "jagged rocky mountain ridgeline against a plain clear pale white sky, no clouds, sharp silhouette edge, foreground rocks"},
+    {"out": "out/ebaja27/ridge_b.png", "w": 1536, "h": 640, "seed": 32, "prompt": "low angle view of a rocky dirt hill crest with scattered boulders against a plain clear pale white sky, no clouds"},
+    {"out": "out/ebaja27/ridge_c.png", "w": 1536, "h": 640, "seed": 33, "prompt": "snow capped Himalayan peaks against a plain clear pale white sky, no clouds, crisp edges"},
+    {"out": "out/ebaja27/ph_buggy_jump.png", "w": 1344, "h": 768, "seed": 41, "prompt": "single seater off-road racing buggy with an orange-red tubular steel roll cage and black carbon fibre side panels, mid air jump over a dirt crest on a mountain trail, dust trail, action sports photograph"},
+    {"out": "out/ebaja27/ph_buggy_climb.png", "w": 1344, "h": 768, "seed": 42, "prompt": "single seater off-road racing buggy with an orange-red tubular steel roll cage and black carbon fibre panels, front three quarter view climbing a rocky mountain trail, dust, golden hour, action sports photograph"},
+    {"out": "out/ebaja27/ph_buggy_studio.png", "w": 1344, "h": 768, "seed": 43, "prompt": "single seater off-road racing buggy with an orange-red tubular steel roll cage and black carbon fibre panels, side view, isolated on a plain white studio background, product photograph"}
+  ]
+}

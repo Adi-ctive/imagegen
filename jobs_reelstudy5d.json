@@ -1,0 +1,4 @@
+{"model":"dreamshaper-xl","style":"professional product photograph, high detail","negative":"text, watermark, logo, letters, words, label, brand, typography, blurry, deformed, cartoon",
+"jobs":[
+{"out":"out/reelstudy/sx06_f.png","w":1344,"h":768,"seed":761,"prompt":"rows of plain unlabeled matte pastel aluminium soda cans in peach, lime, plum and grapefruit colours lined on white shelves in a bright minimal shop, soft daylight, blank cans with no print"}
+]}

@@ -1,0 +1,91 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "epic digital fantasy painting, glossy painterly highlights, razor sharp detail, deep black shadows, dramatic rim light, dark background, matte painting",
+ "negative": "text, watermark, logo, letters, people, person, figure, animal, frame, border, blurry, photo of a room, daylight, sky, low detail, cartoon",
+ "jobs": [
+  {
+   "out": "out/portfolio/ice0.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 700,
+   "prompt": "view straight through a narrow ice canyon, towering walls of faceted blue crystal shards left and right, black void in the centre, frost"
+  },
+  {
+   "out": "out/portfolio/ice1.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 707,
+   "prompt": "inside a glacier cave tunnel, huge translucent blue ice walls with fern frost patterns, icicles hanging from the top edge, dark empty centre"
+  },
+  {
+   "out": "out/portfolio/ice2.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 714,
+   "prompt": "gateway of giant sharp sapphire ice crystals framing a black empty centre, frost crust, cyan glow at the edges"
+  },
+  {
+   "out": "out/portfolio/ice3.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 721,
+   "prompt": "frozen cathedral arch of jagged ice spikes and icicles, deep blue, black void in the middle"
+  },
+  {
+   "out": "out/portfolio/ice4.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 728,
+   "prompt": "tunnel of shattered ice plates, electric blue cracks of light, dark centre"
+  },
+  {
+   "out": "out/portfolio/ice5.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 735,
+   "prompt": "wall of thick clear blue ice with frozen feather frost patterns, close up, icicles on top, dark right side"
+  },
+  {
+   "out": "out/portfolio/fire0.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 750,
+   "prompt": "view straight through a narrow volcanic canyon, towering black rock walls with glowing orange lava cracks left and right, black void in the centre, embers"
+  },
+  {
+   "out": "out/portfolio/fire1.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 757,
+   "prompt": "inside a lava tube tunnel, dark red stone walls with molten veins, flames licking the edges, dark empty centre"
+  },
+  {
+   "out": "out/portfolio/fire2.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 764,
+   "prompt": "gateway of jagged obsidian spikes wrapped in fire framing a black empty centre, embers, orange rim light"
+  },
+  {
+   "out": "out/portfolio/fire3.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 771,
+   "prompt": "burning cathedral arch of charred stone and flames, deep red, black void in the middle"
+  },
+  {
+   "out": "out/portfolio/fire4.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 778,
+   "prompt": "tunnel of shattered basalt plates with magma glowing in the gaps, dark centre, sparks"
+  },
+  {
+   "out": "out/portfolio/fire5.png",
+   "w": 1344,
+   "h": 768,
+   "seed": 785,
+   "prompt": "wall of dark crimson stone with glowing gold cracks, flames along the bottom, close up, dark left side"
+  }
+ ]
+}

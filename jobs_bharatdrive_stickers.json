@@ -1,0 +1,77 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "flat vector sticker illustration, bold dark outlines, bright flat colours, thick white die-cut sticker border, simple shapes, centered, isolated on a plain pale cream background",
+ "negative": "text, letters, words, watermark, signature, logo, photo, photorealistic, 3d render, gradient mesh, blurry, lowres, jpeg artifacts, deformed, cropped, multiple objects, frame",
+ "jobs": [
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/auto.png",
+   "prompt": "a yellow and green Indian auto-rickshaw three-wheeler, side view",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/cow.png",
+   "prompt": "a calm white Indian cow standing on a road",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/pothole.png",
+   "prompt": "a road pothole filled with rain water and an orange traffic cone beside it",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/chai.png",
+   "prompt": "a roadside Indian chai stall with a steel kettle and small glass tumblers",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/truck.png",
+   "prompt": "a colourful Indian goods truck with painted flowers and patterns on its back",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/bike.png",
+   "prompt": "an Indian motorcycle with two riders wearing helmets, side view",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/dog.png",
+   "prompt": "a brown Indian street dog sleeping curled up",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/signal.png",
+   "prompt": "a traffic signal pole with red amber green lights next to a zebra crossing",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/horn.png",
+   "prompt": "a chrome vintage trumpet truck horn with motion lines",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "out": "C:/projects/bharatdrive_perception/catalogue/lab/assets/stickers/mascot.png",
+   "prompt": "a cute friendly yellow auto-rickshaw character with big round eyes and a happy smile, mascot, front three quarter view",
+   "w": 1024,
+   "h": 1024,
+   "seed": 7
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"model":"dreamshaper-xl","style":"","negative":"text, watermark, logo, signature, letters, blurry, deformed, extra fingers, extra limbs, frame border, collage, speech bubble",
+"jobs":[
+{"out":"out/reelstudy/c_hand.png","w":1216,"h":832,"seed":101,"prompt":"graphic novel ink drawing, single elegant pale hand and forearm reaching from the right with a bracelet, thick black ink hatching shadows, isolated on plain solid pure white background"},
+{"out":"out/reelstudy/c_hall.png","w":1344,"h":768,"seed":102,"prompt":"graphic novel ink drawing, dark hall of tall columns, symmetrical one point perspective, vertical black ink hatching, only pure red and black colors, small stone altar at the far end, flat red light"},
+{"out":"out/reelstudy/c_eyes.png","w":1344,"h":640,"seed":103,"prompt":"graphic novel ink drawing, extreme close up of a fictional man's two eyes and brow, brown irises, black ink hatching lines on pure white, high contrast"},
+{"out":"out/reelstudy/c_man.png","w":832,"h":1216,"seed":104,"prompt":"graphic novel ink drawing, full body fictional long haired man in ochre and black robe standing, front view, black ink hatching, isolated on plain solid pure red background"},
+{"out":"out/reelstudy/c_drink.png","w":1024,"h":1024,"seed":105,"prompt":"graphic novel ink drawing, fictional long haired man in ochre robe raising a martini glass, waist up, black ink hatching, isolated on plain solid pure red background"},
+{"out":"out/reelstudy/c_fall.png","w":1024,"h":1024,"seed":106,"prompt":"graphic novel ink drawing, person in blue robe falling upside down through the air, dynamic, black ink hatching, isolated on plain solid pure white background"},
+{"out":"out/reelstudy/c_columns.png","w":1344,"h":768,"seed":107,"prompt":"graphic novel ink drawing, two white marble columns cracking and collapsing with flying stone pieces, black ink hatching, plain solid pure red background"},
+{"out":"out/reelstudy/c_back.png","w":1344,"h":768,"seed":108,"prompt":"graphic novel ink drawing, small man in blue cloak seen from behind facing a ruined white greek temple with red sky behind, black ink vertical hatching, high contrast"},
+{"out":"out/reelstudy/n_graft2.png","w":1344,"h":768,"seed":111,"prompt":"baroque oil painting close up, two hands tying twine around a young grafted pear branch, dark leaves, plain pale grey background, museum quality, crisp"},
+{"out":"out/reelstudy/n_half.png","w":1344,"h":768,"seed":112,"prompt":"baroque oil painting close up, two hands each holding one half of a cut golden pear, plain pale grey background, museum quality, crisp"},
+{"out":"out/reelstudy/n_point.png","w":1344,"h":768,"seed":113,"prompt":"neoclassical oil painting, man in white toga with dark red sash at far left pointing up to a deep blue sky, white clouds low, large empty blue space on the right"},
+{"out":"out/reelstudy/n_pot.png","w":1344,"h":768,"seed":114,"prompt":"neoclassical oil painting, woman in white greek dress at far right pruning a pear tree in a stone pot, plain deep blue sky, large empty blue space on the left"},
+{"out":"out/reelstudy/n_gold.png","w":1344,"h":768,"seed":115,"prompt":"neoclassical oil painting, man in white tunic polishing one gigantic golden pear taller than him, plain deep blue sky, empty blue space on the right"},
+{"out":"out/reelstudy/n_tear.png","w":1344,"h":768,"seed":116,"prompt":"neoclassical oil painting, young man in white tunic with red sash pulling a huge grey velvet curtain on the right side, plain deep blue sky, large empty blue space on the left"},
+{"out":"out/reelstudy/n_boughs.png","w":1344,"h":768,"seed":117,"prompt":"dutch master oil painting, round opening of deep blue sky framed by dark pear branches heavy with golden pears all around the edges, center empty sky"}
+]}

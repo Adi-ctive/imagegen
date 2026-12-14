@@ -1,0 +1,247 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/indore/rajwada__s11.png",
+   "prompt": "Rajwada palace in Indore, a tall seven storey Holkar gateway palace facade, lower storeys of stone and upper storeys of wood with rows of small windows and balconies, a huge arched entrance, old city square, warm evening light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/rajwada__s23.png",
+   "prompt": "Rajwada palace in Indore, a tall seven storey Holkar gateway palace facade, lower storeys of stone and upper storeys of wood with rows of small windows and balconies, a huge arched entrance, old city square, warm evening light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/rajwada__s37.png",
+   "prompt": "Rajwada palace in Indore, a tall seven storey Holkar gateway palace facade, lower storeys of stone and upper storeys of wood with rows of small windows and balconies, a huge arched entrance, old city square, warm evening light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/lal-bagh__s11.png",
+   "prompt": "Lal Bagh Palace in Indore, a grand three storey European renaissance style palace with columns, arched windows and balustrades, ornate iron gates, lawns, soft morning light",
+   "negative": "dome, mughal, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/lal-bagh__s23.png",
+   "prompt": "Lal Bagh Palace in Indore, a grand three storey European renaissance style palace with columns, arched windows and balustrades, ornate iron gates, lawns, soft morning light",
+   "negative": "dome, mughal, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/lal-bagh__s37.png",
+   "prompt": "Lal Bagh Palace in Indore, a grand three storey European renaissance style palace with columns, arched windows and balustrades, ornate iron gates, lawns, soft morning light",
+   "negative": "dome, mughal, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/central-museum__s11.png",
+   "prompt": "an old colonial era museum building in Indore with an arched verandah facade, ancient carved stone sculptures standing in the garden in front, calm afternoon",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/central-museum__s23.png",
+   "prompt": "an old colonial era museum building in Indore with an arched verandah facade, ancient carved stone sculptures standing in the garden in front, calm afternoon",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/central-museum__s37.png",
+   "prompt": "an old colonial era museum building in Indore with an arched verandah facade, ancient carved stone sculptures standing in the garden in front, calm afternoon",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/sarafa__s11.png",
+   "prompt": "Sarafa Bazaar night food market in Indore, a narrow old city lane with closed jewellery shop shutters, rows of street food stalls glowing with warm lamps, steam, silhouettes of visitors, night",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/sarafa__s23.png",
+   "prompt": "Sarafa Bazaar night food market in Indore, a narrow old city lane with closed jewellery shop shutters, rows of street food stalls glowing with warm lamps, steam, silhouettes of visitors, night",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/sarafa__s37.png",
+   "prompt": "Sarafa Bazaar night food market in Indore, a narrow old city lane with closed jewellery shop shutters, rows of street food stalls glowing with warm lamps, steam, silhouettes of visitors, night",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/kanch-mandir__s11.png",
+   "prompt": "interior of a Jain temple completely covered in mirrors and coloured glass mosaic, glittering reflections, ornate glass ceiling and pillars",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/kanch-mandir__s23.png",
+   "prompt": "interior of a Jain temple completely covered in mirrors and coloured glass mosaic, glittering reflections, ornate glass ceiling and pillars",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/kanch-mandir__s37.png",
+   "prompt": "interior of a Jain temple completely covered in mirrors and coloured glass mosaic, glittering reflections, ornate glass ceiling and pillars",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/khajrana__s11.png",
+   "prompt": "a white and saffron Hindu temple with a carved spire, marigold garlands, saffron flags, clay lamps, early morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/khajrana__s23.png",
+   "prompt": "a white and saffron Hindu temple with a carved spire, marigold garlands, saffron flags, clay lamps, early morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/khajrana__s37.png",
+   "prompt": "a white and saffron Hindu temple with a carved spire, marigold garlands, saffron flags, clay lamps, early morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/bada-ganpati__s11.png",
+   "prompt": "an old city Hindu temple with an orange painted facade, a tall arched entrance, saffron flags and marigold garlands, morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/bada-ganpati__s23.png",
+   "prompt": "an old city Hindu temple with an orange painted facade, a tall arched entrance, saffron flags and marigold garlands, morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/bada-ganpati__s37.png",
+   "prompt": "an old city Hindu temple with an orange painted facade, a tall arched entrance, saffron flags and marigold garlands, morning",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/annapurna__s11.png",
+   "prompt": "a South Indian style Hindu temple gateway tower with tiers of colourful sculpted figures, four elephant statues at the entrance, bright daylight",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/annapurna__s23.png",
+   "prompt": "a South Indian style Hindu temple gateway tower with tiers of colourful sculpted figures, four elephant statues at the entrance, bright daylight",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/annapurna__s37.png",
+   "prompt": "a South Indian style Hindu temple gateway tower with tiers of colourful sculpted figures, four elephant statues at the entrance, bright daylight",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/krishnapura-chhatri__s11.png",
+   "prompt": "Krishnapura Chhatris in Indore, ornate Maratha style stone cenotaphs with tall pointed spires and carved pillared halls on the bank of the Khan river, reflections in the water, evening",
+   "negative": "dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/krishnapura-chhatri__s23.png",
+   "prompt": "Krishnapura Chhatris in Indore, ornate Maratha style stone cenotaphs with tall pointed spires and carved pillared halls on the bank of the Khan river, reflections in the water, evening",
+   "negative": "dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/krishnapura-chhatri__s37.png",
+   "prompt": "Krishnapura Chhatris in Indore, ornate Maratha style stone cenotaphs with tall pointed spires and carved pillared halls on the bank of the Khan river, reflections in the water, evening",
+   "negative": "dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/indore/56-dukan__s11.png",
+   "prompt": "a busy modern food street in Indore lined with many small food shops with bright signboards, evening lights, street food, silhouettes of people",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/indore/56-dukan__s23.png",
+   "prompt": "a busy modern food street in Indore lined with many small food shops with bright signboards, evening lights, street food, silhouettes of people",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/indore/56-dukan__s37.png",
+   "prompt": "a busy modern food street in Indore lined with many small food shops with bright signboards, evening lights, street food, silhouettes of people",
+   "negative": "daylight, text, letters, watermark, signature, handwriting, scribble, logo, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/avatars/peacock.png",
+   "prompt": "an Indian peacock head and fanned tail feathers, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/avatars/lotus.png",
+   "prompt": "a pink lotus flower on a lily pad, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/avatars/diya.png",
+   "prompt": "a lit clay diya oil lamp with a warm flame, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/avatars/elephant.png",
+   "prompt": "a friendly decorated Indian elephant with painted forehead, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/avatars/tabla.png",
+   "prompt": "a pair of tabla drums, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/avatars/kite.png",
+   "prompt": "a colourful Indian paper kite flying with its string, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/avatars/tiger.png",
+   "prompt": "a friendly Indian tiger face, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  },
+  {
+   "out": "out/avatars/fort.png",
+   "prompt": "a sandstone fort tower with a domed chhatri and a saffron flag, centered round avatar icon, simple soft gradient background, bold friendly shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 3
+  }
+ ]
+}

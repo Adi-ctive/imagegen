@@ -1,0 +1,309 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+ "jobs": [
+  {
+   "prompt": "a carved sandstone Hindu temple shaped as a stepped pyramid of three storeys of pillared balconies with a flat top, a smaller similar temple beside it, intricate carvings, peach evening sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "tall spire, shikhara, pointed tower, dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sas-bahu__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "a carved sandstone Hindu temple shaped as a stepped pyramid of three storeys of pillared balconies with a flat top, a smaller similar temple beside it, intricate carvings, peach evening sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "tall spire, shikhara, pointed tower, dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sas-bahu__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "a carved sandstone Hindu temple shaped as a stepped pyramid of three storeys of pillared balconies with a flat top, a smaller similar temple beside it, intricate carvings, peach evening sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "tall spire, shikhara, pointed tower, dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sas-bahu__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "a carved sandstone Hindu temple shaped as a stepped pyramid of three storeys of pillared balconies with a flat top, a smaller similar temple beside it, intricate carvings, peach evening sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "tall spire, shikhara, pointed tower, dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sas-bahu__svg.png",
+   "svg": "svg/covers/sas-bahu.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "a very tall narrow rectangular stone Hindu temple tower with a rounded barrel vaulted roof ridge on top like an upturned boat, carved arched niches on the walls, alone on a fort plateau, soft teal sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, onion dome, minaret, spire, mughal, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/teli-ka-mandir__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "a very tall narrow rectangular stone Hindu temple tower with a rounded barrel vaulted roof ridge on top like an upturned boat, carved arched niches on the walls, alone on a fort plateau, soft teal sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, onion dome, minaret, spire, mughal, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/teli-ka-mandir__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "a very tall narrow rectangular stone Hindu temple tower with a rounded barrel vaulted roof ridge on top like an upturned boat, carved arched niches on the walls, alone on a fort plateau, soft teal sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, onion dome, minaret, spire, mughal, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/teli-ka-mandir__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "a very tall narrow rectangular stone Hindu temple tower with a rounded barrel vaulted roof ridge on top like an upturned boat, carved arched niches on the walls, alone on a fort plateau, soft teal sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, onion dome, minaret, spire, mughal, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/teli-ka-mandir__svg.png",
+   "svg": "svg/covers/teli-ka-mandir.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "Hathi Pol, the elephant gate of Gwalior Fort, a massive Rajput sandstone gateway with a pointed arch between two round bastions topped by small domed chhatris, a stone elephant statue, blue tile accents, soft violet sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "conical roof, european castle, spire, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-asi-museum__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "Hathi Pol, the elephant gate of Gwalior Fort, a massive Rajput sandstone gateway with a pointed arch between two round bastions topped by small domed chhatris, a stone elephant statue, blue tile accents, soft violet sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "conical roof, european castle, spire, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-asi-museum__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "Hathi Pol, the elephant gate of Gwalior Fort, a massive Rajput sandstone gateway with a pointed arch between two round bastions topped by small domed chhatris, a stone elephant statue, blue tile accents, soft violet sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "conical roof, european castle, spire, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-asi-museum__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "Hathi Pol, the elephant gate of Gwalior Fort, a massive Rajput sandstone gateway with a pointed arch between two round bastions topped by small domed chhatris, a stone elephant statue, blue tile accents, soft violet sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "conical roof, european castle, spire, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-asi-museum__svg.png",
+   "svg": "svg/covers/fort-asi-museum.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "Gujari Mahal, a rectangular two storey sandstone palace with a long flat facade, rows of arched windows, small domed kiosks on the corners, a tall arched gateway, at the foot of a rocky hill, bright morning",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-gujari__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "Gujari Mahal, a rectangular two storey sandstone palace with a long flat facade, rows of arched windows, small domed kiosks on the corners, a tall arched gateway, at the foot of a rocky hill, bright morning",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-gujari__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "Gujari Mahal, a rectangular two storey sandstone palace with a long flat facade, rows of arched windows, small domed kiosks on the corners, a tall arched gateway, at the foot of a rocky hill, bright morning",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-gujari__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "Gujari Mahal, a rectangular two storey sandstone palace with a long flat facade, rows of arched windows, small domed kiosks on the corners, a tall arched gateway, at the foot of a rocky hill, bright morning",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-gujari__svg.png",
+   "svg": "svg/covers/fort-gujari.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "Man Mandir palace, a long sandstone palace wall with tall round towers crowned by small domed chhatris, bands of turquoise and yellow glazed tiles, on the edge of a cliff, lavender dusk sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-state-palaces__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "Man Mandir palace, a long sandstone palace wall with tall round towers crowned by small domed chhatris, bands of turquoise and yellow glazed tiles, on the edge of a cliff, lavender dusk sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-state-palaces__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "Man Mandir palace, a long sandstone palace wall with tall round towers crowned by small domed chhatris, bands of turquoise and yellow glazed tiles, on the edge of a cliff, lavender dusk sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-state-palaces__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "Man Mandir palace, a long sandstone palace wall with tall round towers crowned by small domed chhatris, bands of turquoise and yellow glazed tiles, on the edge of a cliff, lavender dusk sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "large central dome, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/fort-state-palaces__svg.png",
+   "svg": "svg/covers/fort-state-palaces.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "Jai Vilas Palace, a long white European style palace, three storeys of Italianate columns and arched windows, flat roofline with balustrades, manicured lawn, soft blue sky with pink clouds",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, pink building, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/jai-vilas__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "Jai Vilas Palace, a long white European style palace, three storeys of Italianate columns and arched windows, flat roofline with balustrades, manicured lawn, soft blue sky with pink clouds",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, pink building, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/jai-vilas__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "Jai Vilas Palace, a long white European style palace, three storeys of Italianate columns and arched windows, flat roofline with balustrades, manicured lawn, soft blue sky with pink clouds",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, pink building, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/jai-vilas__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "Jai Vilas Palace, a long white European style palace, three storeys of Italianate columns and arched windows, flat roofline with balustrades, manicured lawn, soft blue sky with pink clouds",
+   "w": 1280,
+   "h": 640,
+   "negative": "dome, pink building, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/jai-vilas__svg.png",
+   "svg": "svg/covers/jai-vilas.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "Suraj Kund, a rectangular ancient stepped stone water tank, stone steps going down on all four sides to still blue green water, old stone walls around it on a fort plateau, warm sunny sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "river, lake, mountains, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/suraj-kund__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "Suraj Kund, a rectangular ancient stepped stone water tank, stone steps going down on all four sides to still blue green water, old stone walls around it on a fort plateau, warm sunny sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "river, lake, mountains, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/suraj-kund__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "Suraj Kund, a rectangular ancient stepped stone water tank, stone steps going down on all four sides to still blue green water, old stone walls around it on a fort plateau, warm sunny sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "river, lake, mountains, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/suraj-kund__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "Suraj Kund, a rectangular ancient stepped stone water tank, stone steps going down on all four sides to still blue green water, old stone walls around it on a fort plateau, warm sunny sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "river, lake, mountains, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/suraj-kund__svg.png",
+   "svg": "svg/covers/suraj-kund.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "a red sandstone Hindu temple built as a giant stone chariot of the sun god, huge carved stone wheels along its base, carved stone horses at the front pulling it, bright orange sunrise sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "live horses, animals, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sun-temple__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "a red sandstone Hindu temple built as a giant stone chariot of the sun god, huge carved stone wheels along its base, carved stone horses at the front pulling it, bright orange sunrise sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "live horses, animals, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sun-temple__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "a red sandstone Hindu temple built as a giant stone chariot of the sun god, huge carved stone wheels along its base, carved stone horses at the front pulling it, bright orange sunrise sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "live horses, animals, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sun-temple__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "a red sandstone Hindu temple built as a giant stone chariot of the sun god, huge carved stone wheels along its base, carved stone horses at the front pulling it, bright orange sunrise sky",
+   "w": 1280,
+   "h": 640,
+   "negative": "live horses, animals, text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, extra towers, modern buildings, cars",
+   "out": "out/redo/sun-temple__svg.png",
+   "svg": "svg/covers/sun-temple.svg",
+   "strength": 0.8,
+   "seed": 11
+  },
+  {
+   "prompt": "Gwalior Fort, long sandstone fortress walls along the top of a flat rocky hill, round bastion towers with domed chhatris, turquoise tile bands, evening sky from indigo to orange",
+   "w": 1280,
+   "h": 640,
+   "out": "out/redo/fort-asi__s23.png",
+   "seed": 23
+  },
+  {
+   "prompt": "Gwalior Fort, long sandstone fortress walls along the top of a flat rocky hill, round bastion towers with domed chhatris, turquoise tile bands, evening sky from indigo to orange",
+   "w": 1280,
+   "h": 640,
+   "out": "out/redo/fort-asi__s37.png",
+   "seed": 37
+  },
+  {
+   "prompt": "Gwalior Fort, long sandstone fortress walls along the top of a flat rocky hill, round bastion towers with domed chhatris, turquoise tile bands, evening sky from indigo to orange",
+   "w": 1280,
+   "h": 640,
+   "out": "out/redo/fort-asi__s51.png",
+   "seed": 51
+  },
+  {
+   "prompt": "Gwalior Fort, long sandstone fortress walls along the top of a flat rocky hill, round bastion towers with domed chhatris, turquoise tile bands, evening sky from indigo to orange",
+   "w": 1280,
+   "h": 640,
+   "out": "out/redo/fort-asi__svg.png",
+   "svg": "svg/covers/fort-asi.svg",
+   "strength": 0.8,
+   "seed": 11
+  }
+ ]
+}

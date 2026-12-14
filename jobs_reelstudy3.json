@@ -1,0 +1,23 @@
+{"model":"dreamshaper-xl","style":"","negative":"text, watermark, logo, letters, table, floor, surface, shadow, reflection, blurry, deformed, frame, people, hands",
+"jobs":[
+{"out":"out/reelstudy/k_matcha.png","w":832,"h":1216,"seed":201,"prompt":"one iced matcha latte in a clear plastic takeaway cup with dome of whipped cream and green drizzle and a straw, blank unbranded cup, floating, isolated on plain flat solid bright magenta background, commercial product photography, sharp"},
+{"out":"out/reelstudy/k_berry.png","w":832,"h":1216,"seed":202,"prompt":"one strawberry milkshake in a clear plastic takeaway cup with whipped cream and strawberries and a straw, blank unbranded cup, floating, isolated on plain flat solid bright green background, commercial product photography, sharp"},
+{"out":"out/reelstudy/k_mango.png","w":832,"h":1216,"seed":203,"prompt":"one mango passion fruit iced drink in a clear plastic takeaway cup with whipped cream and a straw, blank unbranded cup, floating, isolated on plain flat solid bright blue background, commercial product photography, sharp"},
+{"out":"out/reelstudy/k_blue.png","w":832,"h":1216,"seed":204,"prompt":"one purple blueberry shake in a clear plastic takeaway cup with whipped cream and blueberries and a straw, blank unbranded cup, floating, isolated on plain flat solid bright green background, commercial product photography, sharp"},
+{"out":"out/reelstudy/k_mocha.png","w":832,"h":1216,"seed":205,"prompt":"one chocolate mocha shake in a clear plastic takeaway cup with whipped cream and chocolate drizzle and a straw, blank unbranded cup, floating, isolated on plain flat solid bright green background, commercial product photography, sharp"},
+{"out":"out/reelstudy/i_leaf.png","w":832,"h":832,"seed":211,"prompt":"single fresh green tea leaf, macro, isolated on plain flat solid bright magenta background"},
+{"out":"out/reelstudy/i_straw.png","w":832,"h":832,"seed":212,"prompt":"single ripe strawberry, macro, isolated on plain flat solid bright blue background"},
+{"out":"out/reelstudy/i_mango.png","w":832,"h":832,"seed":213,"prompt":"single ripe mango half cut in cubes, macro, isolated on plain flat solid bright blue background"},
+{"out":"out/reelstudy/i_blue.png","w":832,"h":832,"seed":214,"prompt":"single blueberry with bloom, macro, isolated on plain flat solid bright green background"},
+{"out":"out/reelstudy/i_choc.png","w":832,"h":832,"seed":215,"prompt":"single curled dark chocolate shaving chunk, macro, isolated on plain flat solid bright green background"},
+{"out":"out/reelstudy/x_cane.png","w":1024,"h":1024,"seed":221,"prompt":"pile of white chocolate bark with red peppermint pieces and candy canes, floating, isolated on plain flat solid bright green background, luxury product photography"},
+{"out":"out/reelstudy/x_ginger.png","w":1024,"h":1024,"seed":222,"prompt":"stack of milk chocolate bars with gingerbread star cookies and red ribbon, floating, isolated on plain flat solid bright green background, luxury product photography"},
+{"out":"out/reelstudy/x_pist.png","w":1024,"h":1024,"seed":223,"prompt":"broken chocolate bars with green pistachio cream filling and pistachio nuts, floating, isolated on plain flat solid bright blue background, luxury product photography"},
+{"out":"out/reelstudy/x_caramel.png","w":1024,"h":1024,"seed":224,"prompt":"chocolate bars with flowing golden caramel and hazelnuts, floating, isolated on plain flat solid bright green background, luxury product photography"},
+{"out":"out/reelstudy/x_dark.png","w":1024,"h":1024,"seed":225,"prompt":"dark chocolate bars stacked with deep red satin ribbon, floating, isolated on plain flat solid bright green background, luxury product photography"},
+{"out":"out/reelstudy/o_koi.png","w":1216,"h":832,"seed":231,"prompt":"one single ornate orange white and teal koi fish, curved body, side top view, detailed scales, 3d render, isolated on plain flat solid bright green background"},
+{"out":"out/reelstudy/o_crab.png","w":1216,"h":832,"seed":232,"prompt":"one single red crab with white porcelain floral pattern shell, top view, 3d render, isolated on plain flat solid bright green background"},
+{"out":"out/reelstudy/o_roof.png","w":1344,"h":768,"seed":233,"prompt":"golden chinese pagoda roof only, front view, ornate curved eaves, 3d render, isolated on plain flat solid bright green background"},
+{"out":"out/reelstudy/d_hall.png","w":1344,"h":768,"seed":241,"prompt":"photograph of empty indoor swimming pool room with pastel tiles and a doorway, liminal, soft daylight"},
+{"out":"out/reelstudy/d_field.png","w":1344,"h":768,"seed":242,"prompt":"photograph of a lone playground slide in an endless green field under a big sky, liminal"}
+]}

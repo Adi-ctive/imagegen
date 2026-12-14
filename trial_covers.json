@@ -1,0 +1,10 @@
+{
+  "style": "detailed storybook illustration, gouache and ink, soft light, rich texture, Indian heritage art, no text, no people",
+  "jobs": [
+    {"svg": "svg/covers/gwalior-fort.svg", "out": "out/trial/fort_40.png", "prompt": "a long sandstone hilltop fort with round bastions and domed towers at sunset, purple hills", "strength": 0.4, "save_src": true},
+    {"svg": "svg/covers/gwalior-fort.svg", "out": "out/trial/fort_55.png", "prompt": "a long sandstone hilltop fort with round bastions and domed towers at sunset, purple hills", "strength": 0.55},
+    {"svg": "svg/covers/gwalior-fort.svg", "out": "out/trial/fort_70.png", "prompt": "a long sandstone hilltop fort with round bastions and domed towers at sunset, purple hills", "strength": 0.7},
+    {"svg": "svg/covers/sas-bahu.svg", "out": "out/trial/sasbahu_55.png", "prompt": "two ancient carved stone Hindu temples with pyramid towers, warm peach evening sky", "strength": 0.55, "save_src": true},
+    {"svg": "svg/covers/tansen-tomb.svg", "out": "out/trial/tansen_55.png", "prompt": "a Mughal sandstone tomb with a dome and small pillars in a green garden, birds", "strength": 0.55, "save_src": true}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "style": "flat vector illustration, fine ink outlines, warm marigold orange and deep indigo palette, sandstone tones, cream paper texture, clean composition, no text",
+  "jobs": [
+    {"out": "out/test/stamp_badge.png", "prompt": "circular travel badge emblem of an Indian hilltop fort with round bastions, centered", "seed": 7},
+    {"out": "out/test/avatar.png", "prompt": "friendly portrait avatar of a young Indian woman traveller with a backpack, round frame, smiling", "seed": 11},
+    {"out": "out/test/banner.png", "prompt": "panoramic skyline of a sandstone fort on a hill at dawn, birds, soft sky", "w": 1024, "h": 512, "seed": 3}
+  ]
+}

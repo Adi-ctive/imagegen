@@ -1,0 +1,5 @@
+{"model":"dreamshaper-xl","style":"professional photograph, high detail","negative":"text, watermark, logo, letters, words, blurry, deformed, cartoon, dirt road, footpath",
+"jobs":[
+{"out":"out/reelstudy/sx01_5.png","w":1024,"h":768,"seed":705,"prompt":"motorsport race circuit asphalt track with red and white kerbs climbing a steep hill through dense pine forest, light mist, armco barriers, empty track"},
+{"out":"out/reelstudy/sx01_6.png","w":1024,"h":768,"seed":706,"prompt":"wide asphalt motor racing track long straight with red and white kerbs and pit grandstand, tall trees behind, golden late summer light, empty track"}
+]}

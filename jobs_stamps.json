@@ -1,0 +1,471 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/stamps/gwalior-zoo__s11.png",
+   "prompt": "a white tiger resting on rocks under big old trees in a green city park zoo enclosure, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/gwalior-zoo__s23.png",
+   "prompt": "a white tiger resting on rocks under big old trees in a green city park zoo enclosure, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/chaturbhuj-temple__s11.png",
+   "prompt": "a tiny ancient rock-cut Hindu shrine carved into a sandstone cliff, small pillared porch with a short curved spire, on a fort hill, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/chaturbhuj-temple__s23.png",
+   "prompt": "a tiny ancient rock-cut Hindu shrine carved into a sandstone cliff, small pillared porch with a short curved spire, on a fort hill, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/gopachal__s11.png",
+   "prompt": "huge ancient Jain Tirthankara figures carved standing in rows inside niches of a tall sandstone cliff face, serene stone statues, Gwalior fort hill",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/gopachal__s23.png",
+   "prompt": "huge ancient Jain Tirthankara figures carved standing in rows inside niches of a tall sandstone cliff face, serene stone statues, Gwalior fort hill",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/assi-khamba-bawri__s11.png",
+   "prompt": "an old stone stepwell with many slender carved stone pillars around a deep square water tank, shaded courtyard inside a fort",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/assi-khamba-bawri__s23.png",
+   "prompt": "an old stone stepwell with many slender carved stone pillars around a deep square water tank, shaded courtyard inside a fort",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/moti-mahal__s11.png",
+   "prompt": "a large cream and white Scindia era palace with long arched colonnades and a central courtyard garden, colonial Indian architecture",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/moti-mahal__s23.png",
+   "prompt": "a large cream and white Scindia era palace with long arched colonnades and a central courtyard garden, colonial Indian architecture",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/maharaj-bada__s11.png",
+   "prompt": "an old city square with a round fountain garden in the centre surrounded by grand colonial heritage buildings with domes and arches, busy market town Lashkar",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/maharaj-bada__s23.png",
+   "prompt": "an old city square with a round fountain garden in the centre surrounded by grand colonial heritage buildings with domes and arches, busy market town Lashkar",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/bateshwar__s11.png",
+   "prompt": "rows of many small ancient sandstone Hindu temples with curved spires spread across a green hillside clearing, restored ruins, morning light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/bateshwar__s23.png",
+   "prompt": "rows of many small ancient sandstone Hindu temples with curved spires spread across a green hillside clearing, restored ruins, morning light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/padavali__s11.png",
+   "prompt": "a small sandstone fort wall with a gateway guarded by stone elephant statues, behind it an ancient richly carved temple hall, rural Madhya Pradesh",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/padavali__s23.png",
+   "prompt": "a small sandstone fort wall with a gateway guarded by stone elephant statues, behind it an ancient richly carved temple hall, rural Madhya Pradesh",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/mitaoli__s11.png",
+   "prompt": "a circular ancient stone temple with many small shrine cells around a round courtyard on a rocky hilltop, long stone steps leading up, open sky",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/mitaoli__s23.png",
+   "prompt": "a circular ancient stone temple with many small shrine cells around a round courtyard on a rocky hilltop, long stone steps leading up, open sky",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/gohad-fort__s11.png",
+   "prompt": "a large old Jat fort with massive sandstone walls, round bastions and a palace inside, dry countryside of Bhind",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/gohad-fort__s23.png",
+   "prompt": "a large old Jat fort with massive sandstone walls, round bastions and a palace inside, dry countryside of Bhind",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/ghatigaon__s11.png",
+   "prompt": "wide golden grassland savanna with scattered acacia trees and blackbuck antelopes grazing, wildlife sanctuary, soft morning haze",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/ghatigaon__s23.png",
+   "prompt": "wide golden grassland savanna with scattered acacia trees and blackbuck antelopes grazing, wildlife sanctuary, soft morning haze",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/geoscience-museum__s11.png",
+   "prompt": "a small museum hall with display cases of colourful rocks, minerals and fossils, a large ammonite fossil and a globe, warm interior light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/geoscience-museum__s23.png",
+   "prompt": "a small museum hall with display cases of colourful rocks, minerals and fossils, a large ammonite fossil and a globe, warm interior light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/rani-samadhi__s11.png",
+   "prompt": "a tall bronze equestrian statue of a warrior queen on a rearing horse holding a raised sword, on a high stone pedestal in a garden memorial, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/rani-samadhi__s23.png",
+   "prompt": "a tall bronze equestrian statue of a warrior queen on a rearing horse holding a raised sword, on a high stone pedestal in a garden memorial, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/scindia-chhatris__s11.png",
+   "prompt": "ornate sandstone royal cenotaph memorials with domes, carved pavilions and spires in pink and yellow stone among green lawns, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/scindia-chhatris__s23.png",
+   "prompt": "ornate sandstone royal cenotaph memorials with domes, carved pavilions and spires in pink and yellow stone among green lawns, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/italian-garden__s11.png",
+   "prompt": "a small formal garden with neat hedges, fountains, a stone balustrade and flower beds next to a palace, Italian garden design with Indian plants",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/italian-garden__s23.png",
+   "prompt": "a small formal garden with neat hedges, fountains, a stone balustrade and flower beds next to a palace, Italian garden design with Indian plants",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/sarod-ghar__s11.png",
+   "prompt": "an old heritage haveli house turned into a music museum, a polished wooden sarod instrument displayed in front, arched doorways",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/sarod-ghar__s23.png",
+   "prompt": "an old heritage haveli house turned into a music museum, a polished wooden sarod instrument displayed in front, arched doorways",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/sarafa-gwalior__s11.png",
+   "prompt": "a narrow old Indian bazaar lane lined with small jewellery and cloth shops under old balconies, colourful awnings, evening lamps, no people",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/sarafa-gwalior__s23.png",
+   "prompt": "a narrow old Indian bazaar lane lined with small jewellery and cloth shops under old balconies, colourful awnings, evening lamps, no people",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/abul-fazal-tomb__s11.png",
+   "prompt": "a small weathered 17th century Mughal stone tomb with a single dome on a square base in open dry countryside",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/abul-fazal-tomb__s23.png",
+   "prompt": "a small weathered 17th century Mughal stone tomb with a single dome on a square base in open dry countryside",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/annapurna__s11.png",
+   "prompt": "a tall ornate south Indian style Hindu temple tower with colourful carvings, a grand gateway with four carved stone elephant statues, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/annapurna__s23.png",
+   "prompt": "a tall ornate south Indian style Hindu temple tower with colourful carvings, a grand gateway with four carved stone elephant statues, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/choral-dam__s11.png",
+   "prompt": "a calm reservoir lake behind a low dam with green forested hills of central India, sunset reflection on the water",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/choral-dam__s23.png",
+   "prompt": "a calm reservoir lake behind a low dam with green forested hills of central India, sunset reflection on the water",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/indore-zoo__s11.png",
+   "prompt": "a city zoo with deer grazing in a green enclosure under shady trees and a small pond, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/indore-zoo__s23.png",
+   "prompt": "a city zoo with deer grazing in a green enclosure under shady trees and a small pond, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/regional-park__s11.png",
+   "prompt": "a lakeside park with paddle boats on a calm lake, lawns, flower gardens and walking paths, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/regional-park__s23.png",
+   "prompt": "a lakeside park with paddle boats on a calm lake, lawns, flower gardens and walking paths, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/gandhi-hall__s11.png",
+   "prompt": "an Indo-Gothic town hall of red sandstone and white marble with a tall clock tower and pointed arches, lawn in front, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/gandhi-hall__s23.png",
+   "prompt": "an Indo-Gothic town hall of red sandstone and white marble with a tall clock tower and pointed arches, lawn in front, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/bhim-janmabhoomi__s11.png",
+   "prompt": "a modern white memorial building shaped like a Buddhist stupa with a dome and pillars, garden in front, Mhow",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/bhim-janmabhoomi__s23.png",
+   "prompt": "a modern white memorial building shaped like a Buddhist stupa with a dome and pillars, garden in front, Mhow",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/bijasan-mata__s11.png",
+   "prompt": "a small white and saffron Hindu hilltop temple with a flag, long staircase up a green hill, sunrise",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/bijasan-mata__s23.png",
+   "prompt": "a small white and saffron Hindu hilltop temple with a flag, long staircase up a green hill, sunrise",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/pitra-parvat__s11.png",
+   "prompt": "a giant golden metal statue of Hanuman seated in meditation on top of a green hill, seen from far away, blue sky, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/pitra-parvat__s23.png",
+   "prompt": "a giant golden metal statue of Hanuman seated in meditation on top of a green hill, seen from far away, blue sky, Indore",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/gommatgiri__s11.png",
+   "prompt": "a white marble Jain hill shrine with a tall standing Bahubali stone statue and many small white marble temples around it on a hilltop",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/gommatgiri__s23.png",
+   "prompt": "a white marble Jain hill shrine with a tall standing Bahubali stone statue and many small white marble temples around it on a hilltop",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/sirpur-lake__s11.png",
+   "prompt": "a wide wetland lake with reeds and many water birds, painted storks, herons and flamingos, calm water, soft morning light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/sirpur-lake__s23.png",
+   "prompt": "a wide wetland lake with reeds and many water birds, painted storks, herons and flamingos, calm water, soft morning light",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  },
+  {
+   "out": "out/stamps/jam-gate__s11.png",
+   "prompt": "an old stone gateway with an arch and bastions on a ridge road, overlooking a wide green valley of the Vindhya hills, picnic spot",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/jam-gate__s23.png",
+   "prompt": "an old stone gateway with an arch and bastions on a ridge road, overlooking a wide green valley of the Vindhya hills, picnic spot",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  }
+ ]
+}

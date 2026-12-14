@@ -1,0 +1,23 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/stamps/baija-taal__s11.png",
+   "prompt": "a small calm city lake with a few paddle boats, a cream Scindia era palace with long arched colonnades in the background, trees along the bank, late afternoon light, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 11
+  },
+  {
+   "out": "out/stamps/baija-taal__s23.png",
+   "prompt": "a small calm city lake with a few paddle boats, a cream Scindia era palace with long arched colonnades in the background, trees along the bank, late afternoon light, Gwalior",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+   "w": 1280,
+   "h": 640,
+   "seed": 23
+  }
+ ]
+}

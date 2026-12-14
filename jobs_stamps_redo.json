@@ -1,0 +1,71 @@
+{
+ "model": "dreamshaper-xl",
+ "style": "storybook gouache illustration, ink linework, painterly texture, Indian heritage travel poster",
+ "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars",
+ "jobs": [
+  {
+   "out": "out/stamps/padavali__s37.png",
+   "prompt": "an 18th century sandstone fort gateway guarded by two carved grey stone elephant sculptures on plinths, an old carved temple hall visible inside, rural Madhya Pradesh",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/stamps/padavali__s51.png",
+   "prompt": "an 18th century sandstone fort gateway guarded by two carved grey stone elephant sculptures on plinths, an old carved temple hall visible inside, rural Madhya Pradesh",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 51
+  },
+  {
+   "out": "out/stamps/mitaoli__s37.png",
+   "prompt": "aerial view of a circular open-air ancient stone temple on a hilltop, a ring of many small shrine cells around a round open courtyard with a small shrine in the centre, stone steps up the hill",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/stamps/mitaoli__s51.png",
+   "prompt": "aerial view of a circular open-air ancient stone temple on a hilltop, a ring of many small shrine cells around a round open courtyard with a small shrine in the centre, stone steps up the hill",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 51
+  },
+  {
+   "out": "out/stamps/sarod-ghar__s37.png",
+   "prompt": "a museum room in an old Indian haveli, a sarod displayed on a stand, an Indian lute with a wide carved wooden body, a polished metal fingerboard and a round skin-covered belly, framed old photographs on the wall",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/stamps/sarod-ghar__s51.png",
+   "prompt": "a museum room in an old Indian haveli, a sarod displayed on a stand, an Indian lute with a wide carved wooden body, a polished metal fingerboard and a round skin-covered belly, framed old photographs on the wall",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 51
+  },
+  {
+   "out": "out/stamps/italian-garden__s37.png",
+   "prompt": "a small formal city garden in India with clipped hedges in geometric beds, a round stone fountain, flower beds and palm trees, a low stone balustrade, no buildings",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 37
+  },
+  {
+   "out": "out/stamps/italian-garden__s51.png",
+   "prompt": "a small formal city garden in India with clipped hedges in geometric beds, a round stone fountain, flower beds and palm trees, a low stone balustrade, no buildings",
+   "negative": "text, letters, watermark, signature, handwriting, scribble, logo, people, crowd, faces, photo, photorealistic, 3d render, blurry, lowres, jpeg artifacts, deformed, modern buildings, cars, live animals, guitar, european villa",
+   "w": 1280,
+   "h": 640,
+   "seed": 51
+  }
+ ]
+}

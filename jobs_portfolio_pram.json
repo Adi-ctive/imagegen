@@ -1,0 +1,5 @@
+{"model":"dreamshaper-xl","style":"documentary photograph, 35mm lens, natural light, realistic, sharp","negative":"people, text, letters, watermark, logo, illustration, painting, 3d render, cartoon, blurry, deformed, duplicate, cluttered","jobs":[
+{"out":"out/packs/comp1.png","prompt":"college computer lab in India, two rows of desks with large black desktop computer monitors facing the camera, keyboards, plastic chairs, plain cream walls, tiled floor, tube lights","w":1216,"h":832,"seed":11},
+{"out":"out/packs/comp2.png","prompt":"small college computer classroom, one long row of desks along the wall with six black desktop monitors switched on with blue screens, seen from the front at an angle, plain walls, ceiling fan","w":1216,"h":832,"seed":27},
+{"out":"out/packs/campus.png","prompt":"front of a modest three storey engineering college building in central India, pale yellow walls, trees, gravel drive, clear morning","w":1216,"h":832,"seed":5},
+{"out":"out/packs/paper1.png","prompt":"blank sheet of slightly aged off white legal paper, faint fold creases, flat lay from directly above, fills the frame, even light","w":896,"h":1216,"seed":3}]}

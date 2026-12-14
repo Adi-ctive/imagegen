@@ -1,0 +1,19 @@
+{
+  "model": "dreamshaper-xl",
+  "style": "professional automotive photography backplate, empty scene, no vehicles, shot on Sony A7R IV 35mm lens, camera at knee height, photorealistic, ultra detailed, high dynamic range, sharp focus",
+  "negative": "car, vehicle, buggy, truck, motorcycle, people, person, animal, cartoon, illustration, painting, cgi, text, watermark, logo, blurry, deformed, oversaturated",
+  "jobs": [
+    {"out": "out/ebaja27_plates/desert_gold_1.png", "w": 1344, "h": 768, "seed": 101, "prompt": "wide flat sandy dirt clearing in the foreground with tyre tracks, desert hills behind, low golden hour sun on the left side, warm dust haze in the air, long shadows"},
+    {"out": "out/ebaja27_plates/desert_gold_2.png", "w": 1344, "h": 768, "seed": 102, "prompt": "wide flat sandy dirt clearing in the foreground with tyre tracks, desert hills behind, low golden hour sun on the left side, warm dust haze in the air, long shadows"},
+    {"out": "out/ebaja27_plates/desert_gold_3.png", "w": 1344, "h": 768, "seed": 103, "prompt": "wide flat sandy dirt clearing in the foreground with tyre tracks, desert hills behind, low golden hour sun on the left side, warm dust haze in the air, long shadows"},
+    {"out": "out/ebaja27_plates/ridge_dusk_1.png", "w": 1344, "h": 768, "seed": 111, "prompt": "flat gravel dirt plateau in the foreground on top of a mountain ridge, dramatic dusk sky with orange clouds, layered mountain ranges in the distance, cool blue shadows"},
+    {"out": "out/ebaja27_plates/ridge_dusk_2.png", "w": 1344, "h": 768, "seed": 112, "prompt": "flat gravel dirt plateau in the foreground on top of a mountain ridge, dramatic dusk sky with orange clouds, layered mountain ranges in the distance, cool blue shadows"},
+    {"out": "out/ebaja27_plates/ridge_dusk_3.png", "w": 1344, "h": 768, "seed": 113, "prompt": "flat gravel dirt plateau in the foreground on top of a mountain ridge, dramatic dusk sky with orange clouds, layered mountain ranges in the distance, cool blue shadows"},
+    {"out": "out/ebaja27_plates/quarry_1.png", "w": 1344, "h": 768, "seed": 121, "prompt": "flat packed dirt floor of a rocky quarry in the foreground, tall layered rock walls behind, bright overcast soft daylight, dusty atmosphere, muted earth tones"},
+    {"out": "out/ebaja27_plates/quarry_2.png", "w": 1344, "h": 768, "seed": 122, "prompt": "flat packed dirt floor of a rocky quarry in the foreground, tall layered rock walls behind, bright overcast soft daylight, dusty atmosphere, muted earth tones"},
+    {"out": "out/ebaja27_plates/quarry_3.png", "w": 1344, "h": 768, "seed": 123, "prompt": "flat packed dirt floor of a rocky quarry in the foreground, tall layered rock walls behind, bright overcast soft daylight, dusty atmosphere, muted earth tones"},
+    {"out": "out/ebaja27_plates/forest_mud_1.png", "w": 1344, "h": 768, "seed": 131, "prompt": "wide flat muddy dirt track in the foreground with puddles, misty pine forest behind, soft overcast morning light, wet ground reflections"},
+    {"out": "out/ebaja27_plates/forest_mud_2.png", "w": 1344, "h": 768, "seed": 132, "prompt": "wide flat muddy dirt track in the foreground with puddles, misty pine forest behind, soft overcast morning light, wet ground reflections"},
+    {"out": "out/ebaja27_plates/forest_mud_3.png", "w": 1344, "h": 768, "seed": 133, "prompt": "wide flat muddy dirt track in the foreground with puddles, misty pine forest behind, soft overcast morning light, wet ground reflections"}
+  ]
+}
